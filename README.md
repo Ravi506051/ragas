@@ -1,3 +1,29 @@
+<!-- Portfolio overview added by Ravi506051. The upstream project and its maintainers retain authorship of the original software and documentation. -->
+
+# Evaluation for LLM and RAG applications
+
+> **Portfolio fork by [@Ravi506051](https://github.com/Ravi506051).** This repository is a fork of [vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas); the upstream maintainers remain the authors of the original project. See the upstream repository and its license before use.
+
+## About this portfolio fork
+
+Evaluate retrieval-augmented generation and LLM application quality with metrics and test-data workflows.
+
+### What it offers
+
+- RAG and LLM evaluation workflows
+- Metrics to inspect retrieval and answer quality
+- Useful for repeatable experiments and regression checks
+
+### Project links
+
+- **This fork:** https://github.com/Ravi506051/ragas
+- **Canonical upstream:** https://github.com/vibrantlabsai/ragas
+- **License:** See the `LICENSE` file in this repository and the upstream license terms.
+
+This fork preserves the upstream project files and documentation below. The overview above is for portfolio navigation; it does not claim that the underlying project was independently authored or modified here.
+
+---
+
 <h1 align="center">
   <img style="vertical-align:middle" height="200"
   src="https://raw.githubusercontent.com/vibrantlabsai/ragas/main/docs/_static/imgs/logo.png">
